@@ -1,27 +1,13 @@
 👋 Hola, soy Deivid
 
-💻 Desarrollador Fullstack con experiencia en desarrollo de aplicaciones web y de escritorio		
+## 👨‍💻 Sobre mí
 
-🚀 Especializado en PHP, JavaScript y .NET	
 
-🏗️ Enfocado en arquitectura MVC, APIs REST y bases de datos relacionales	
+Soy desarrollador web enfocado en construir aplicaciones web completas, desde la lógica del backend hasta interfaces dinámicas en el frontend.
 
-☁️ Actualmente fortaleciendo conocimientos en Cloud y microservicios	
+He trabajado con PHP, JavaScript y .NET desarrollando soluciones con arquitectura MVC, APIs REST y manejo de bases de datos. Me interesa crear sistemas organizados, funcionales y escalables.
 
-🌎 Colombia | Disponible para trabajo remoto	
+Actualmente estoy fortaleciendo mis conocimientos en cloud y microservicios, con el objetivo de seguir creciendo como desarrollador y aportar valor en proyectos reales.
 
-💼 Experiencia y enfoque profesional
+🌎 Colombia | Disponible para trabajo remoto
 
-🔹 Desarrollo y mantenimiento de aplicaciones web y de escritorio	
-
-🔹 Implementación de CRUDs completos con conexión a bases de datos	
-
-🔹 Diseño de soluciones usando arquitectura MVC	
-
-🔹 Creación y consumo de APIs REST	
-
-🔹 Manejo de bases de datos (consultas, procedimientos almacenados)	
-
-🔹 Integración entre frontend y backend	
-
-🔹 Uso de control de versiones con Git y trabajo organizado por commits	
